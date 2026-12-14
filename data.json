@@ -1,7 +1,47 @@
 {
-  "updatedAt": "2026-12-13 18:25",
+  "updatedAt": "2026-12-14 18:49",
   "count": 300,
   "articles": [
+    {
+      "id": "93a053af2a84",
+      "title": "データセンターの排熱を有効利用できないか？と考えたことがあったが、温度が中途半端なせいで熱利用の仕組みの方がコストが掛かると気づいた「あとは公共性か…」",
+      "summary": "データセンターの排熱を有効利用できないか？と考えたことがあったが、温度が中途半端なせいで熱利用の仕組みの方がコストが掛かると気づいた「あとは公共性か…」&nbsp;&nbsp;Togetter",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9zV0MyZGt5c2lEakxTUXNBdDhILTMwS2RjcUU1aGlZSE9vY09vMGVLcHZTR0V6Y3NZbDVJaTFwQUZucDhBX3c?oc=5",
+      "source": "news",
+      "sourceName": "Togetter",
+      "date": "2026-12-14",
+      "keywords": [
+        "コスト"
+      ]
+    },
+    {
+      "id": "547b99021293",
+      "title": "野村不／東京都新宿区に複合施設建設／７～１２階にホテルを配置",
+      "summary": "野村不／東京都新宿区に複合施設建設／７～１２階にホテルを配置&nbsp;&nbsp;日刊建設工業新聞",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA1MUFlNDRmWlNnbkE4cnRXSnY4VlFtdFdjdFBNR1ZaRkZLNWxEeDdCU085Ui1PVWZWV0lSTl84TzZFMjhabV9v?oc=5",
+      "source": "news",
+      "sourceName": "日刊建設工業新聞",
+      "date": "2026-12-14",
+      "keywords": [
+        "施設",
+        "複合",
+        "建設"
+      ]
+    },
+    {
+      "id": "d47f30b037c1",
+      "title": "ダイビル／新宿アルタ跡地に延べ１・４万平米の複合施設／２８年着工へ",
+      "summary": "ダイビル／新宿アルタ跡地に延べ１・４万平米の複合施設／２８年着工へ&nbsp;&nbsp;日刊建設工業新聞",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YYU5STGtXWjlSQ3Atc3ktWHFRNDFvSXdpUDc1ZjVJWUo5SnJmNTQwOVhlTTM3N1pkbVZGbGpyYllIdzNwR3Fv?oc=5",
+      "source": "news",
+      "sourceName": "日刊建設工業新聞",
+      "date": "2026-12-14",
+      "keywords": [
+        "施設",
+        "複合",
+        "建設"
+      ]
+    },
     {
       "id": "1a598d1b94b7",
       "title": "県立会津病院跡地に屋内遊び場 公共施設工事、安全祈る 若松",
@@ -51,6 +91,31 @@
       "keywords": [
         "施設",
         "複合"
+      ]
+    },
+    {
+      "id": "917be1e2d2eb",
+      "title": "最優秀賞に倉敷市 公共施設再編評価 日本ファシリティマネジメント大賞",
+      "summary": "最優秀賞に倉敷市 公共施設再編評価 日本ファシリティマネジメント大賞&nbsp;&nbsp;山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pNUVZa2dUdHdCR1h2TWc5NkJIU1VHUFBpZHdHbGdseDhpdHpUUkdvaWZ5b096ZHVlTnNDSEJZY3lsNjE1NHJJRThiblo3OHNFaF9uNXB3djRTMzFoSkEzWjN4cDVxYjQ?oc=5",
+      "source": "news",
+      "sourceName": "山陽新聞",
+      "date": "2026-12-12",
+      "keywords": [
+        "施設",
+        "再編"
+      ]
+    },
+    {
+      "id": "1154b9326a7c",
+      "title": "会津若松市の県立病院跡地に子どもの遊び場などの公共施設 安全祈願祭を実施 （福島テレビ）",
+      "summary": "会津若松市の県立病院跡地に子どもの遊び場などの公共施設 安全祈願祭を実施 （福島テレビ）&nbsp;&nbsp;Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kU2ZTWFQ3UVZQNjdnRUpzSU9QZ1JGeTlUQ2VELVlJRUZ4YllRM1hBbGtSd1Y0YlZlSGg0d3RDRWFCRGlOekVrek1MZTZ6X1NuRDRPUzluRkVMby1iSnBZa2thMloxckFfbUcwbElPT2N0b0x5Q2ZyX3M1d0Y0akE?oc=5",
+      "source": "news",
+      "sourceName": "Yahoo!ニュース",
+      "date": "2026-12-12",
+      "keywords": [
+        "施設"
       ]
     },
     {
@@ -121,25 +186,41 @@
       ]
     },
     {
-      "id": "917be1e2d2eb",
-      "title": "最優秀賞に倉敷市 公共施設再編評価 日本ファシリティマネジメント大賞",
-      "summary": "最優秀賞に倉敷市 公共施設再編評価 日本ファシリティマネジメント大賞&nbsp;&nbsp;山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pNUVZa2dUdHdCR1h2TWc5NkJIU1VHUFBpZHdHbGdseDhpdHpUUkdvaWZ5b096ZHVlTnNDSEJZY3lsNjE1NHJJRThiblo3OHNFaF9uNXB3djRTMzFoSkEzWjN4cDVxYjQ?oc=5",
-      "source": "news",
-      "sourceName": "山陽新聞",
-      "date": "2026-12-10",
-      "keywords": [
-        "施設",
-        "再編"
-      ]
-    },
-    {
       "id": "8e7275546bed",
       "title": "建設推進派も「許容範囲を超えた」 仙台・青葉山複合施設 与野党市議が基本設計の見直し要求",
       "summary": "建設推進派も「許容範囲を超えた」 仙台・青葉山複合施設 与野党市議が基本設計の見直し要求&nbsp;&nbsp;河北新報オンライン",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYd1hjTFJLRjNwa3ZUQ0hPT2JILVJIcW5Lck9XZ044R0VtWVNrcmJIWEZHLWVmckNNMHNhNUxnem5mR2ppVEdHSlBKUEw3QjZ5M1l5akxYTUFWVmM?oc=5",
       "source": "news",
       "sourceName": "河北新報オンライン",
+      "date": "2026-12-10",
+      "keywords": [
+        "施設",
+        "複合",
+        "建設"
+      ]
+    },
+    {
+      "id": "c2ae7bc46e15",
+      "title": "倉敷・児島 短大など点在６施設を駅前に集約 市が複合施設整備に着手",
+      "summary": "倉敷・児島 短大など点在６施設を駅前に集約 市が複合施設整備に着手&nbsp;&nbsp;山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01NEtRNTNaVTRkVUhfWFA1WFdjekc1TF9EdzMxVlRDRlZTS0RCSUhnZnRHODlHVDAyM1VZaHl1bEpZWjNxMWF3TnJ5dml0a3hia3I3b3lWbVhZYU9UX2dSd3BKNFVJejQ?oc=5",
+      "source": "news",
+      "sourceName": "山陽新聞",
+      "date": "2026-12-10",
+      "keywords": [
+        "施設",
+        "複合",
+        "集約",
+        "整備"
+      ]
+    },
+    {
+      "id": "72345a45130c",
+      "title": "漢江の東岸は、首都広場や太陽銀河複合施設の建設によって変貌を遂げつつある。",
+      "summary": "漢江の東岸は、首都広場や太陽銀河複合施設の建設によって変貌を遂げつつある。&nbsp;&nbsp;Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdjVtRWR5Q2gtTHpjbnhlMmlFZXF5R1ljSmNhRWN5V1hDX2o5OXY5WFRzeTQ1Z2JEYVE5Q2Y4NDZZU1A1a01aSXRaX0tVXzUwdmVrVjIyRlJuOHhaUVUtajYweGZDbGJKVlRaR095R3YzSURUMi02SjZYWldfWVNaclRhbmJHRm5uVXN6VnljMGdxWmRHNUlQZGMwTQ?oc=5",
+      "source": "news",
+      "sourceName": "Vietnam.vn",
       "date": "2026-12-10",
       "keywords": [
         "施設",
@@ -413,21 +494,6 @@
       ]
     },
     {
-      "id": "c2ae7bc46e15",
-      "title": "倉敷・児島 短大など点在６施設を駅前に集約 市が複合施設整備に着手",
-      "summary": "倉敷・児島 短大など点在６施設を駅前に集約 市が複合施設整備に着手&nbsp;&nbsp;山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01NEtRNTNaVTRkVUhfWFA1WFdjekc1TF9EdzMxVlRDRlZTS0RCSUhnZnRHODlHVDAyM1VZaHl1bEpZWjNxMWF3TnJ5dml0a3hia3I3b3lWbVhZYU9UX2dSd3BKNFVJejQ?oc=5",
-      "source": "news",
-      "sourceName": "山陽新聞",
-      "date": "2026-12-07",
-      "keywords": [
-        "施設",
-        "複合",
-        "集約",
-        "整備"
-      ]
-    },
-    {
       "id": "0fd8fbdd1ee3",
       "title": "「恵庭市島松地区複合施設（しまのわ）」がオープンします！／恵庭市ホームページ",
       "summary": "「恵庭市島松地区複合施設（しまのわ）」がオープンします！／恵庭市ホームページ&nbsp;&nbsp;恵庭市",
@@ -656,6 +722,20 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU2RHZkVZY1FqVFZlYi03WFlpcjR1N1VuMFZTUmVIN3dsZjdOM2hqS3hnMEVTcEVqTjBxYjBadkd3LXc3U0ZuYkk1a1NnbUFvaDN5bnhFQjFiNmJvMVFTNUtTb3VULWc4ODU0UDRORzYtOGZUM0lUczdXLXIyQy1MaUJtS2NKQQ?oc=5",
       "source": "news",
       "sourceName": "千葉県公式ホームページ",
+      "date": "2026-12-04",
+      "keywords": [
+        "施設",
+        "複合",
+        "建設"
+      ]
+    },
+    {
+      "id": "229b2cd563d1",
+      "title": "岡山市中心部に複合施設建設 コバシＨＤ、飲食店や事務所誘致",
+      "summary": "岡山市中心部に複合施設建設 コバシＨＤ、飲食店や事務所誘致&nbsp;&nbsp;山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Rdm5SbTcwWmxsdlRyWmhqMlpRSHR5bnFqR2VUVVdMVDFaSWIxTUhUVk9zbUJrMTQ1b08tVnBCOW92VnNvUl85OWFRV0FaajNsWGR3NDFhX2N2azRQQ0pWYUgtaFBaZk0?oc=5",
+      "source": "news",
+      "sourceName": "山陽新聞",
       "date": "2026-12-04",
       "keywords": [
         "施設",
@@ -3809,83 +3889,6 @@
       "date": "2026-11-10",
       "keywords": [
         "多機能"
-      ]
-    },
-    {
-      "id": "67a812afa897",
-      "title": "香川県が県畜産公社に出資を検討 坂出市に新たな食肉処理施設を整備へ",
-      "summary": "香川県が県畜産公社に出資を検討 坂出市に新たな食肉処理施設を整備へ&nbsp;&nbsp;KSBニュース",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxaGRDaUN4NzZ1SkFHeG8tT2VVbHU3bHZEWVFPTUVkSmtGWkhRall1RDYxX1d1UzkwQXJZQlRyaTgwd2NRV3ZGS0VTUXFVZUxQ?oc=5",
-      "source": "news",
-      "sourceName": "KSBニュース",
-      "date": "2026-11-10",
-      "keywords": [
-        "施設",
-        "整備"
-      ]
-    },
-    {
-      "id": "110563d69c43",
-      "title": "コミュニティ供用複合施設整備事業 建築計画・工事のお知らせ",
-      "summary": "コミュニティ供用複合施設整備事業 建築計画・工事のお知らせ&nbsp;&nbsp;宜野湾市",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTzRLOVdyVE1JTHJOWDhvTWJnS05td1BUcFVHc0ZUMXN2eTZlbFBQbGRiWnA2RG0yTFJtRkc5MGFRMGdBRjZoaS05cnVPQjgyWTVlWndJNml2OGNFbGlaWF84Y05Fcy0zWEtkNzNKMHpGSTBEa09qc0EyMkhTclJLTFA0bTRvTERDNnBjZ25sVGk1Q2c5RDJJbDBpOXBMSmhUT3Vqem5fOThhZw?oc=5",
-      "source": "news",
-      "sourceName": "宜野湾市",
-      "date": "2026-11-10",
-      "keywords": [
-        "施設",
-        "複合",
-        "整備"
-      ]
-    },
-    {
-      "id": "7573c188a41e",
-      "title": "公共施設再生から宿泊事業へ―辰野町とgoodhood 住宅・旧図書館を小規模PFIで再生 遊休資産に新たな役割",
-      "summary": "公共施設再生から宿泊事業へ―辰野町とgoodhood 住宅・旧図書館を小規模PFIで再生 遊休資産に新たな役割&nbsp;&nbsp;ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03T1lEVHlMenlFaTlNcldTUWNBRXU4VnRKZHYxclFQckRaTlRaUm9TNVhabnNqbXlLeDBRckxVc0IwemRYdU82OURINUN5VWJMWXlGNGUtR2tsaGxfcHlZRzdFbGxiYjV2QVU4Nnk1TFdXQUs5OVE?oc=5",
-      "source": "news",
-      "sourceName": "ニコニコニュース",
-      "date": "2026-11-09",
-      "keywords": [
-        "施設",
-        "PFI"
-      ]
-    },
-    {
-      "id": "4cff27f66bbd",
-      "title": "プレハブ建築システム市場規模、2025年に約2,070億米ドル――2032年まで年平均6.2％成長、住宅需要と建設の工業化が市場をけん引",
-      "summary": "プレハブ建築システム市場規模、2025年に約2,070億米ドル――2032年まで年平均6.2％成長、住宅需要と建設の工業化が市場をけん引&nbsp;&nbsp;Newscast.jp",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40VzdoZEZGTzQ0MEw5SjhMS0wxSHBxZEN0SFZBNWp3b3lJV0JpaWJFZjZQdDJBUFNaeGFFd2RrdkpNVXVhTkdFRV92cUttUkE?oc=5",
-      "source": "news",
-      "sourceName": "Newscast.jp",
-      "date": "2026-11-09",
-      "keywords": [
-        "建設"
-      ]
-    },
-    {
-      "id": "b03d985f10e1",
-      "title": "【詳報】伊原木知事と大森市長 公の場で5年ぶりの対談「新フットボールスタジアム」の建設について語られたことは【第2話】",
-      "summary": "【詳報】伊原木知事と大森市長 公の場で5年ぶりの対談「新フットボールスタジアム」の建設について語られたことは【第2話】&nbsp;&nbsp;TBS NEWS DIG",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BUVJXZkUtTEtMMjh6MVc1TzdKSUhTeERQVW5sXzFNX3N0MENUdkNLZkVqQURrMXhjZDF5ZDVkUU42a3NEQTFEbnhKYnN4bi1LZXl6MW9WdWx5R2I1MFY3eg?oc=5",
-      "source": "news",
-      "sourceName": "TBS NEWS DIG",
-      "date": "2026-11-09",
-      "keywords": [
-        "建設"
-      ]
-    },
-    {
-      "id": "34b9c618a41b",
-      "title": "公共施設再生から宿泊事業へ―辰野町とgoodhood 住宅・旧図書館を小規模PFIで再生 遊休資産に新たな役割（オーヴォ）",
-      "summary": "公共施設再生から宿泊事業へ―辰野町とgoodhood 住宅・旧図書館を小規模PFIで再生 遊休資産に新たな役割（オーヴォ）&nbsp;&nbsp;Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yVEdZdUNxWVhzZm55MXJ2eTN1TlgxdmQzb3dFQ09QOVZpaF9GYUtEdkgyY1RfUlZNOEpWQndaTElxVnBiRTRtNE9KR0ItMEwxUXBBM0I1LVFUQm90bEpTMU1XbVIyNC10Y1ZYVTNYUTBIdDRqbU9yLW1pcTdBQW8?oc=5",
-      "source": "news",
-      "sourceName": "Yahoo!ニュース",
-      "date": "2026-11-09",
-      "keywords": [
-        "施設",
-        "PFI"
       ]
     }
   ]
