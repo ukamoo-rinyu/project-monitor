@@ -1,7 +1,46 @@
 {
-  "updatedAt": "2026-12-20 09:26",
+  "updatedAt": "2026-12-21 09:54",
   "count": 300,
   "articles": [
+    {
+      "id": "5ca402000415",
+      "title": "「光教のインフラに隣接する公共分譲」…GH・東部建設、「光教自然&セントレヴィル」の正式契約を締結",
+      "summary": "「光教のインフラに隣接する公共分譲」…GH・東部建設、「光教自然&セントレヴィル」の正式契約を締結&nbsp;&nbsp;매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1COXQybTdkeldpa2RnbnpPc0ExZ0VkLTVySGF3ZGN4bFdvU0s2RHN0WDZha09Jek9kZ3lpZVVuNGhtZFJiLWxtb21MYmtJLXAxSWh1azB3?oc=5",
+      "source": "news",
+      "sourceName": "매일경제",
+      "date": "2026-12-21",
+      "keywords": [
+        "建設"
+      ]
+    },
+    {
+      "id": "917be1e2d2eb",
+      "title": "最優秀賞に倉敷市 公共施設再編評価 日本ファシリティマネジメント大賞",
+      "summary": "最優秀賞に倉敷市 公共施設再編評価 日本ファシリティマネジメント大賞&nbsp;&nbsp;山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pNUVZa2dUdHdCR1h2TWc5NkJIU1VHUFBpZHdHbGdseDhpdHpUUkdvaWZ5b096ZHVlTnNDSEJZY3lsNjE1NHJJRThiblo3OHNFaF9uNXB3djRTMzFoSkEzWjN4cDVxYjQ?oc=5",
+      "source": "news",
+      "sourceName": "山陽新聞",
+      "date": "2026-12-20",
+      "keywords": [
+        "施設",
+        "再編"
+      ]
+    },
+    {
+      "id": "023b1dd50961",
+      "title": "愛媛県・今治市中心部に約91億円の複合拠点、2030年開業へ。公共施設の再編で人の流れは変わるか",
+      "summary": "愛媛県・今治市中心部に約91億円の複合拠点、2030年開業へ。公共施設の再編で人の流れは変わるか&nbsp;&nbsp;健美家",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16MXhwRnY4UnhWOXBRSml1d1ROVUpuaU9DcVB5VVdKRHk4VmJOMmZaYUZNb3ZNRFgtRHZHSWdTNGFsMGdXNFBjVU9BTTVTN1otZkxHM3BRZ2JTR3ExeDAwRFA3aE4?oc=5",
+      "source": "news",
+      "sourceName": "健美家",
+      "date": "2026-12-20",
+      "keywords": [
+        "施設",
+        "再編",
+        "複合"
+      ]
+    },
     {
       "id": "b88b9008034d",
       "title": "保健センター複合施設整備、事業費は約70億円規模に！工事契約議案に反対しました",
@@ -147,6 +186,20 @@
       "date": "2026-12-18",
       "keywords": [
         "建設"
+      ]
+    },
+    {
+      "id": "75277846f337",
+      "title": "検証 ２６年度倉敷市当初予算案（上）公共施設再編 人口減向けコスト抑制",
+      "summary": "検証 ２６年度倉敷市当初予算案（上）公共施設再編 人口減向けコスト抑制&nbsp;&nbsp;山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oeUZBaDY4b3NxaFllR2VqZDFDZU03VVRkX3FXQWtpOVk1UmttUnM5V0I1cVI4STdIX1FXNzJsaUtpdXhpeTcxZkRJUzJaeDhBX1E?oc=5",
+      "source": "news",
+      "sourceName": "山陽新聞",
+      "date": "2026-12-18",
+      "keywords": [
+        "施設",
+        "再編",
+        "コスト"
       ]
     },
     {
@@ -388,6 +441,19 @@
       ]
     },
     {
+      "id": "b62f4d60e562",
+      "title": "【大田区議会総務財政委員会】～12月15日（火）危機管理体制・公共施設の再編など～本日は総務財...",
+      "summary": "【大田区議会総務財政委員会】～12月15日（火）危機管理体制・公共施設の再編など～本日は総務財...&nbsp;&nbsp;選挙ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0eU9WaU1RWG9YTjltaEgtVGxPc1NFa0YyckpRVGhsNGg4Um9jdjU4MmtrbHB4V09QWFJqdVQxdmR2dWpHTnpkSXluYzB2THBFckViTllqWnpKRXlZMGVn?oc=5",
+      "source": "news",
+      "sourceName": "選挙ドットコム",
+      "date": "2026-12-15",
+      "keywords": [
+        "施設",
+        "再編"
+      ]
+    },
+    {
       "id": "93a053af2a84",
       "title": "データセンターの排熱を有効利用できないか？と考えたことがあったが、温度が中途半端なせいで熱利用の仕組みの方がコストが掛かると気づいた「あとは公共性か…」",
       "summary": "データセンターの排熱を有効利用できないか？と考えたことがあったが、温度が中途半端なせいで熱利用の仕組みの方がコストが掛かると気づいた「あとは公共性か…」&nbsp;&nbsp;Togetter",
@@ -425,6 +491,18 @@
         "施設",
         "複合",
         "建設"
+      ]
+    },
+    {
+      "id": "5b861c2c3c11",
+      "title": "松本市の公共施設のうち8.2％を削減へ 7割が建築から30年以上経過",
+      "summary": "松本市の公共施設のうち8.2％を削減へ 7割が建築から30年以上経過&nbsp;&nbsp;信濃毎日新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hYUFob1BCZGgzR0ZwZFBLMm5UVzdwckNpOFZxV3NMdkRWd29PZUEwcWctQ3gxcVloeWRPNWFjZjlabWF0Q2lNbVBvMWwzZXFmRFRMQ1ZpeXExY1NCUGxCVGJsSTBwUDVhcEctUllHUkI?oc=5",
+      "source": "news",
+      "sourceName": "信濃毎日新聞デジタル",
+      "date": "2026-12-14",
+      "keywords": [
+        "施設"
       ]
     },
     {
@@ -543,19 +621,6 @@
         "施設",
         "複合",
         "建設"
-      ]
-    },
-    {
-      "id": "917be1e2d2eb",
-      "title": "最優秀賞に倉敷市 公共施設再編評価 日本ファシリティマネジメント大賞",
-      "summary": "最優秀賞に倉敷市 公共施設再編評価 日本ファシリティマネジメント大賞&nbsp;&nbsp;山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pNUVZa2dUdHdCR1h2TWc5NkJIU1VHUFBpZHdHbGdseDhpdHpUUkdvaWZ5b096ZHVlTnNDSEJZY3lsNjE1NHJJRThiblo3OHNFaF9uNXB3djRTMzFoSkEzWjN4cDVxYjQ?oc=5",
-      "source": "news",
-      "sourceName": "山陽新聞",
-      "date": "2026-12-10",
-      "keywords": [
-        "施設",
-        "再編"
       ]
     },
     {
@@ -1503,6 +1568,19 @@
       "keywords": [
         "施設",
         "複合"
+      ]
+    },
+    {
+      "id": "5b5e198b5389",
+      "title": "公共施設再編に向けた地域別実行計画について",
+      "summary": "公共施設再編に向けた地域別実行計画について&nbsp;&nbsp;新潟市",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSXhVOVV3UG53ZUUzejEzWFRtUnZzNGxzanlPNE9GSWpUN19uVGN1VDVHTlp1dTVnSDdWR3VuVGNQbHlKcG9pdF9GemtYZElkVEh6MnBlZVhMU3l0YngybnZfNFAyMTN1elBENlFhZS04cFl6cUdFdUF0U2JjZ29SNFphWjBaa0hmME80aV9xMm1MUmlEMGFQWA?oc=5",
+      "source": "news",
+      "sourceName": "新潟市",
+      "date": "2026-12-01",
+      "keywords": [
+        "施設",
+        "再編"
       ]
     },
     {
@@ -3817,80 +3895,6 @@
       "date": "2026-11-12",
       "keywords": [
         "施設"
-      ]
-    },
-    {
-      "id": "cbf6e5397834",
-      "title": "除菌ワイプ市場2035年予測：施設の衛生管理と高付加価値製品の革新が成長を牽引 - ニュースと統計",
-      "summary": "除菌ワイプ市場2035年予測：施設の衛生管理と高付加価値製品の革新が成長を牽引 - ニュースと統計&nbsp;&nbsp;IndexBox",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdHhXcjFUVEpIcHFSdUhSVXlMeXY4Nk01Uk9neThzdklybUV6OUNsYU5GRXRzT2ZlY0didEpjMlYzaDhkRUVOVTNKeGxCMmRtUlZRcUpLQ0tza2RPWmkxZ3BkVktrbHJBb2xUUnNUTnZKWlhfYnI0UzBqVk5BbHRpMC1HXy1JUFJXWmt5ODZEMDFJdGxEMzBjSHdYRlhqb1JKVzhOWUhBa1FHMk53NUx1aURTa0w2UlRrUF9ZOUVmWVNhZ2RkT0pqTm9kdTdQYjFUcHRvRDNOajVrLUNFS0pTSlJfZEVuOVhiOGpn?oc=5",
-      "source": "news",
-      "sourceName": "IndexBox",
-      "date": "2026-11-12",
-      "keywords": [
-        "施設"
-      ]
-    },
-    {
-      "id": "407a5fb6d61e",
-      "title": "丸亀市 賑わい拠点施設建築工事入札結果",
-      "summary": "丸亀市 賑わい拠点施設建築工事入札結果&nbsp;&nbsp;建通新聞",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTWR5bHpNQjktMVBLUmI3X1BSNjFXamtfbjdxV25qcWY3SXo4NHdRVGg4QURUcXBZSXQxQ080RUktSWVXSkpxNTRZQXZYMHdOelNpUDIyeWt0NzQ5QVJ1Y2dwVzl5ZVBwUm9fc1hUekVrVHpvTWtrREFna1kwbUpiZQ?oc=5",
-      "source": "news",
-      "sourceName": "建通新聞",
-      "date": "2026-11-12",
-      "keywords": [
-        "施設"
-      ]
-    },
-    {
-      "id": "171aee3bb111",
-      "title": "東浦中学校・東浦文化広場複合施設（モデル事業）",
-      "summary": "東浦中学校・東浦文化広場複合施設（モデル事業）&nbsp;&nbsp;東浦町",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcjVpMlRjSzNWUVR4aHI4a2dQTXpIX3VvLXF1V04ycEQwUlAta0kxRzI2dnZDbThDM2EtbjlqQUxiUi1nV0JTRkFNbUg4a3NQSTR6Nlg4TDFyeXEtN1NPZ1Rta05qZWxXd2NvOGUyUjlQNmlrWDVWQnotUk92T1o4MHYyUDJtWlFEWDAtYXZ3WGJxM3NQVlBUcjZRemo?oc=5",
-      "source": "news",
-      "sourceName": "東浦町",
-      "date": "2026-11-12",
-      "keywords": [
-        "施設",
-        "複合"
-      ]
-    },
-    {
-      "id": "16513dea43d7",
-      "title": "社説：湯沢市の新複合施設 幅広い世代、交流の場に",
-      "summary": "社説：湯沢市の新複合施設 幅広い世代、交流の場に&nbsp;&nbsp;秋田魁新報電子版",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wS1o3Vnk3a0dhb0dZQWd1aHZuOEh2c1dKbl92V1hwTnZUWXVGdHpMWEtaUy1ySFdGOXRqTFhpVjZXWGdocGhpeXVXc0lsZFIwMGpqR3VjSWhFemtEOGZ4LUNn?oc=5",
-      "source": "news",
-      "sourceName": "秋田魁新報電子版",
-      "date": "2026-11-11",
-      "keywords": [
-        "施設",
-        "複合"
-      ]
-    },
-    {
-      "id": "047b853c3352",
-      "title": "奈良・橿原「医大新駅」周辺6.2haの一体開発が本格化！約384億円で新アリーナ・駅前整備の事業者公募、2031年国スポへ",
-      "summary": "奈良・橿原「医大新駅」周辺6.2haの一体開発が本格化！約384億円で新アリーナ・駅前整備の事業者公募、2031年国スポへ&nbsp;&nbsp;再都市化",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Nb1Zsb3hKdnY0NEZiNUpkSEhwVFhoZ2hvdUZkc3JlRWtrUVBvdm44QnlsQnpQS0cxcF9jcHl0UXBXMHlkb3JsUlBIT1dQYWFmemYzTHBGekduVVNjS1E?oc=5",
-      "source": "news",
-      "sourceName": "再都市化",
-      "date": "2026-11-11",
-      "keywords": [
-        "整備"
-      ]
-    },
-    {
-      "id": "5888b5aae19d",
-      "title": "【福岡仕事図鑑2026 Vol.3】～あなたと福岡の企業をつなぐ新しい就活情報～④ 溝江建設株式会社",
-      "summary": "【福岡仕事図鑑2026 Vol.3】～あなたと福岡の企業をつなぐ新しい就活情報～④ 溝江建設株式会社&nbsp;&nbsp;ふくおかナビ",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9FcUpnTDhrZHdmN25CMmhXUk5jNC0zNktGckVuYVVKV0p6eEx0alliVU1VNTFRQ0NxUkxzUTFQOUl6dmtDR1dmVnZ3?oc=5",
-      "source": "news",
-      "sourceName": "ふくおかナビ",
-      "date": "2026-11-11",
-      "keywords": [
-        "建設"
       ]
     }
   ]
