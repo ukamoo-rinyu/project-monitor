@@ -1,7 +1,48 @@
 {
-  "updatedAt": "2026-12-22 11:59",
+  "updatedAt": "2026-12-23 10:56",
   "count": 300,
   "articles": [
+    {
+      "id": "e4ca065ef1f7",
+      "title": "クラーク空港公社、複合施設建設で２社と契約",
+      "summary": "クラーク空港公社、複合施設建設で２社と契約&nbsp;&nbsp;NNAアジア",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvUlRMV0hhVTRzdTNtTEpaYW91b2M3em5tUEZ6N0FibmF5NGU1U1Y5WEszRzBNRV92SHpFaFZTMGFVcGlZSEE?oc=5",
+      "source": "news",
+      "sourceName": "NNAアジア",
+      "date": "2026-12-23",
+      "keywords": [
+        "施設",
+        "複合",
+        "建設"
+      ]
+    },
+    {
+      "id": "8c5fe4d3fd23",
+      "title": "松菱跡地の複合施設整備へ 一般建築への移行で事業化",
+      "summary": "松菱跡地の複合施設整備へ 一般建築への移行で事業化&nbsp;&nbsp;建通新聞",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSjV0TkdNOEJHMUdvZkhIMWpOcHdPSDFkUjVBcXRsM0VMNnl6TXpPMFp2YVIyNWxjWG11NVhPdTR2d2dpRGlTM21xUzhrbmhNT19WcGNyX2QyVU5zd1dkcS1XVHUwT25QdFNCTnZxN3JSQ0ZjX3ZuN3B0ZEdlZzhEbw?oc=5",
+      "source": "news",
+      "sourceName": "建通新聞",
+      "date": "2026-12-23",
+      "keywords": [
+        "施設",
+        "複合",
+        "整備"
+      ]
+    },
+    {
+      "id": "065ee1a7c2ee",
+      "title": "倉敷市 水島臨鉄栄駅前の公園拡張 公共施設再編合わせ にぎわい創出へ",
+      "summary": "倉敷市 水島臨鉄栄駅前の公園拡張 公共施設再編合わせ にぎわい創出へ&nbsp;&nbsp;山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHRHlQU2YtVHljVzJsREFJRzlUZHJETDV1R2hkcGkxTkdBYTNZdHpBeHZiWHNVRVZGcFBaN1VhN3FkMlJBWUVvUnlMWjV3bklvT2xMbUpNYXMtdExoTUtfTWYzWW10Y1puWi1wSFJSZG1MQQ?oc=5",
+      "source": "news",
+      "sourceName": "山陽新聞",
+      "date": "2026-12-22",
+      "keywords": [
+        "施設",
+        "再編"
+      ]
+    },
     {
       "id": "5ca402000415",
       "title": "「光教のインフラに隣接する公共分譲」…GH・東部建設、「光教自然&セントレヴィル」の正式契約を締結",
@@ -380,16 +421,16 @@
       ]
     },
     {
-      "id": "917be1e2d2eb",
-      "title": "最優秀賞に倉敷市 公共施設再編評価 日本ファシリティマネジメント大賞",
-      "summary": "最優秀賞に倉敷市 公共施設再編評価 日本ファシリティマネジメント大賞&nbsp;&nbsp;山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pNUVZa2dUdHdCR1h2TWc5NkJIU1VHUFBpZHdHbGdseDhpdHpUUkdvaWZ5b096ZHVlTnNDSEJZY3lsNjE1NHJJRThiblo3OHNFaF9uNXB3djRTMzFoSkEzWjN4cDVxYjQ?oc=5",
+      "id": "6a78b0ba5a37",
+      "title": "大分駅東に複合施設、ホールやホテルで回遊促す 遊休地、大分市が利活用方針（西日本新聞me）",
+      "summary": "大分駅東に複合施設、ホールやホテルで回遊促す 遊休地、大分市が利活用方針（西日本新聞me）&nbsp;&nbsp;Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lWVpzMVdQdzRfTHJiOEJic2sxNTUtT2F1SFFBMnVwOGptamRfcHZVMEQxVlZUTW10OUhYTHVMYUhaY3Z1UlJncTYtUWVrbVRtX25mZDNYeXN2Ui0xd3NWdWZoYUNkcVVjeU52SDl5T1c3QVVoS3J3cU90WXF1bDg?oc=5",
       "source": "news",
-      "sourceName": "山陽新聞",
-      "date": "2026-12-17",
+      "sourceName": "Yahoo!ニュース",
+      "date": "2026-12-18",
       "keywords": [
         "施設",
-        "再編"
+        "複合"
       ]
     },
     {
@@ -536,6 +577,18 @@
       "keywords": [
         "施設",
         "複合"
+      ]
+    },
+    {
+      "id": "bd02ca9d4463",
+      "title": "岡山市新庁舎が建築プロジェクト表彰 ＣＯＰの一環、環境配慮を評価",
+      "summary": "岡山市新庁舎が建築プロジェクト表彰 ＣＯＰの一環、環境配慮を評価&nbsp;&nbsp;山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Mblo4Wng2enVJaWZwWkw3bHh3RWp1VE5UOHZYMjA3ZzNJcUh5aU4yZzVOMFYxanVHSVlxYXh0ajMyUm5YSGxwU1JnMWtoYnh0bi1qYVcxclg?oc=5",
+      "source": "news",
+      "sourceName": "山陽新聞",
+      "date": "2026-12-16",
+      "keywords": [
+        "建築プロジェクト"
       ]
     },
     {
@@ -812,6 +865,19 @@
       ]
     },
     {
+      "id": "917be1e2d2eb",
+      "title": "最優秀賞に倉敷市 公共施設再編評価 日本ファシリティマネジメント大賞",
+      "summary": "最優秀賞に倉敷市 公共施設再編評価 日本ファシリティマネジメント大賞&nbsp;&nbsp;山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pNUVZa2dUdHdCR1h2TWc5NkJIU1VHUFBpZHdHbGdseDhpdHpUUkdvaWZ5b096ZHVlTnNDSEJZY3lsNjE1NHJJRThiblo3OHNFaF9uNXB3djRTMzFoSkEzWjN4cDVxYjQ?oc=5",
+      "source": "news",
+      "sourceName": "山陽新聞",
+      "date": "2026-12-10",
+      "keywords": [
+        "施設",
+        "再編"
+      ]
+    },
+    {
       "id": "89d61df86fff",
       "title": "【タイ】ＵＡＥ不動産大手、首都で高層複合施設を開発［建設］",
       "summary": "【タイ】ＵＡＥ不動産大手、首都で高層複合施設を開発［建設］&nbsp;&nbsp;au Webポータル",
@@ -913,6 +979,19 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrWS1hYTgzdEhSdjQ4ekhHWlFGZGlMbFFqUzNkY1luWndYZ25jTnREdE5NV0RwNFNuQ3g0aTNYWGx3MEU4SExXVWxGUG8wZ1ZfdnNhd1Y1bjl2bmwxSXBiX255UXVsTjRSVEVicmFLRlFOR3V2dGFV?oc=5",
       "source": "news",
       "sourceName": "山陽新聞",
+      "date": "2026-12-10",
+      "keywords": [
+        "施設",
+        "再編"
+      ]
+    },
+    {
+      "id": "2c711d31938d",
+      "title": "動く市政教室「公共施設再編を考える第3弾」",
+      "summary": "動く市政教室「公共施設再編を考える第3弾」&nbsp;&nbsp;新潟市",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IRTdnNnRsajhOTDl4X2RBdGV1Z1BudDZEdGU4cjZHRTlxUzRqUTBrS2NtQTZFbG16MEVrYnFieDRIQ0pFOWxFOTZuTlc2dHR4eGd3Wm95WUhwZDVYMVN2NEt1SG4yNnRwT0dNRG0zSGlvaUo3aFRRVWFVRlRhelU?oc=5",
+      "source": "news",
+      "sourceName": "新潟市",
       "date": "2026-12-10",
       "keywords": [
         "施設",
@@ -1172,19 +1251,6 @@
       ]
     },
     {
-      "id": "0fd8fbdd1ee3",
-      "title": "「恵庭市島松地区複合施設（しまのわ）」がオープンします！／恵庭市ホームページ",
-      "summary": "「恵庭市島松地区複合施設（しまのわ）」がオープンします！／恵庭市ホームページ&nbsp;&nbsp;恵庭市",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOd0pxY2d5eXVJYmotQ0p6ZjJxQU9wbWdNU1ZTZFdxUFl4elBGczRMRldIMTlNWVRMejVVMzgtalFrNHo0aUVGNFFmNzU5ODNIZGpMVmpjTnRJbWhhQnF1am5GaDJ5MnBnYzFCUDE4U0RhdTBVcVFGUENoVmVDMjA4Uko3M25WMy1kREdZSUVtOHh0d3IteGd0bl9EbEZhQVV0U1A1RWtNd0dReDl4R2NNUi0tS2NkaHJVYmQ1LU51Mk1jcE03VWZtNG5kdXFWcUhLSU9SSFFaZVk3SzV6bFBxbWVUZWhXUQ?oc=5",
-      "source": "news",
-      "sourceName": "恵庭市",
-      "date": "2026-12-07",
-      "keywords": [
-        "施設",
-        "複合"
-      ]
-    },
-    {
       "id": "8d739ad80852",
       "title": "バンコク・プラトゥーナムに48階建ての大型複合施設「PLATINUM PALAIS」建設順調！",
       "summary": "バンコク・プラトゥーナムに48階建ての大型複合施設「PLATINUM PALAIS」建設順調！&nbsp;&nbsp;タイニュース・クロスボンバー",
@@ -1391,20 +1457,6 @@
       "keywords": [
         "施設",
         "複合"
-      ]
-    },
-    {
-      "id": "505cc882af4c",
-      "title": "新千葉県立図書館・県文書館複合施設 建設工事の進捗状況",
-      "summary": "新千葉県立図書館・県文書館複合施設 建設工事の進捗状況&nbsp;&nbsp;千葉県公式ホームページ",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNU2RHZkVZY1FqVFZlYi03WFlpcjR1N1VuMFZTUmVIN3dsZjdOM2hqS3hnMEVTcEVqTjBxYjBadkd3LXc3U0ZuYkk1a1NnbUFvaDN5bnhFQjFiNmJvMVFTNUtTb3VULWc4ODU0UDRORzYtOGZUM0lUczdXLXIyQy1MaUJtS2NKQQ?oc=5",
-      "source": "news",
-      "sourceName": "千葉県公式ホームページ",
-      "date": "2026-12-04",
-      "keywords": [
-        "施設",
-        "複合",
-        "建設"
       ]
     },
     {
@@ -2189,6 +2241,20 @@
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYeU4zRGtQdkVscjNxbUFXbUtKMHIzUmpXMGY5dVdjd3VNQ0E1Q2k1MVlRdWxtNzllWGRMQlJLRlpUSnhSVWsxRGxCTQ?oc=5",
       "source": "news",
       "sourceName": "47NEWS",
+      "date": "2026-11-28",
+      "keywords": [
+        "施設",
+        "複合",
+        "建設"
+      ]
+    },
+    {
+      "id": "7e6a21dfdae8",
+      "title": "更地となっている松菱の跡地（２７日、浜松市中央区で） : 松菱跡 複合施設建設へ…浜松中心街 活性化に追い風 ：写真",
+      "summary": "更地となっている松菱の跡地（２７日、浜松市中央区で） : 松菱跡 複合施設建設へ…浜松中心街 活性化に追い風 ：写真&nbsp;&nbsp;読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mcTNUYXNNVzZzT2N5ZmdfUGFnN0RnNE14OTh0dThfdTZ4cUw5MVBWNE13b3ctSzhHRHFhQlo0eklCYmxjc3ZmUmdUdmY2bDIycmhYbHdiNXJTbFUxMWZpOVdxaVNNa3ZMR2c?oc=5",
+      "source": "news",
+      "sourceName": "読売新聞",
       "date": "2026-11-28",
       "keywords": [
         "施設",
@@ -3797,19 +3863,6 @@
       ]
     },
     {
-      "id": "2c711d31938d",
-      "title": "動く市政教室「公共施設再編を考える第3弾」",
-      "summary": "動く市政教室「公共施設再編を考える第3弾」&nbsp;&nbsp;新潟市",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IRTdnNnRsajhOTDl4X2RBdGV1Z1BudDZEdGU4cjZHRTlxUzRqUTBrS2NtQTZFbG16MEVrYnFieDRIQ0pFOWxFOTZuTlc2dHR4eGd3Wm95WUhwZDVYMVN2NEt1SG4yNnRwT0dNRG0zSGlvaUo3aFRRVWFVRlRhelU?oc=5",
-      "source": "news",
-      "sourceName": "新潟市",
-      "date": "2026-11-15",
-      "keywords": [
-        "施設",
-        "再編"
-      ]
-    },
-    {
       "id": "b2c54423f5ff",
       "title": "藻類由来建材市場、2035年まで拡大へ：カーボンネガティブ建設の義務化が普及を後押し - ニュースと統計",
       "summary": "藻類由来建材市場、2035年まで拡大へ：カーボンネガティブ建設の義務化が普及を後押し - ニュースと統計&nbsp;&nbsp;IndexBox",
@@ -3856,56 +3909,6 @@
       "date": "2026-11-14",
       "keywords": [
         "整備"
-      ]
-    },
-    {
-      "id": "74ae5b4a1984",
-      "title": "ミーディンに建設予定の25億2300万ベトナムドン規模の多目的スポーツ複合施設の用地を詳しく見てみよう。",
-      "summary": "ミーディンに建設予定の25億2300万ベトナムドン規模の多目的スポーツ複合施設の用地を詳しく見てみよう。&nbsp;&nbsp;Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd3Myc2dVTXcxYjI1d0RzNmFjc3hmbzc3d0hlSTV3aU5CVmFhSW0yajZycnp0RUhjNWE3cmNfdVNIdlRzQm44VWljSHE0clU2RGpURnlIRXpyVGJTTXphUUdwNElWRng3TWREUHF2dElQYklOb2xiTkcyS055SXBCWm1mUDljR3JILXZ3eUdqd2dsOFh0NUVhMERzS1E?oc=5",
-      "source": "news",
-      "sourceName": "Vietnam.vn",
-      "date": "2026-11-14",
-      "keywords": [
-        "施設",
-        "複合",
-        "建設"
-      ]
-    },
-    {
-      "id": "c6dbd66655e6",
-      "title": "【府中市】中央文化センターなどが一つの施設に",
-      "summary": "【府中市】中央文化センターなどが一つの施設に&nbsp;&nbsp;選挙ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2RXVVRkZYSTBSZ0NleE54QW55Zk9GcE1OenBud2JrczFkQ3VlOElYNWdNUzRJTmZHU1MxcnJnM2t5STZTN3Q2WG53ZDZaTENDbkUzb1hNMklkS2xhRV9B?oc=5",
-      "source": "news",
-      "sourceName": "選挙ドットコム",
-      "date": "2026-11-13",
-      "keywords": [
-        "施設"
-      ]
-    },
-    {
-      "id": "15c49a0d8cb3",
-      "title": "公共施設や住宅、鷹巣中心へ誘導　北秋田市・都市計画、第２次素案への意見公募",
-      "summary": "公共施設や住宅、鷹巣中心へ誘導 北秋田市・都市計画、第２次素案への意見公募&nbsp;&nbsp;ｄメニューニュース",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV05kVEttdjNFQjFhR253UC1FUzRNYVZleTEzUExUT1hIeUNmYTZDbVREVFk5ZzU3QndmbnNpSEVVbFVzdFRud1hCMUtUV2tvNW04UjMwdkF3UXNQcy1fYkJqdHhBajAxc1U5TDJQQmxoRWFhMVhSdW5VRnZ3TG0zTWY1UWVaYlh5NlZmLUEwUmMwTHZmNmU0cnE0OGJ6R0ozanhxVmV5c25fTC16TUFiLURFVEFGTDRPSTZZd2NKV0Foc1ViVTg0MVg0Z1F5UVduNVVlNmhlclMzZW_SAYsBQVVfeXFMUEliUHJXZEVnTnlWWHJCV1MyQWNNR3RrTGE0blVhZTBBc1dCUTZXa01aSmR6ZkkxT1o3WTRNM2hHNnVDajVONk83QUN2ckdqTEs4cWFmaXJZcDBqUkFHS1pVdFNNQXVULXdVYU9nM3FrNVRHS2ZXdl9oYnNUMTlTMXZHYm51cmlDWjZ2aw?oc=5",
-      "source": "news",
-      "sourceName": "ｄメニューニュース",
-      "date": "2026-11-13",
-      "keywords": [
-        "施設"
-      ]
-    },
-    {
-      "id": "cb82cd5a31a3",
-      "title": "日本建設資材市場：インフラの更新、耐震建築、持続可能な素材が新たな成長機会を創出",
-      "summary": "日本建設資材市場：インフラの更新、耐震建築、持続可能な素材が新たな成長機会を創出&nbsp;&nbsp;ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YREt1d3lweUJ6REF3SGRrYzN1QzczZ1BualJQaU4tY1hfRzBMZzhSdU8xcldtUzBPbDR0VE1tazAzX2lPdmlSSk1FQnRpb0JzTDFMNG5wMnpCM205VjRlbVY2Nzh5dV8ta1Bpc3oxUS1kdkM5dl9SVjF3WQ?oc=5",
-      "source": "news",
-      "sourceName": "ニコニコニュース",
-      "date": "2026-11-13",
-      "keywords": [
-        "建設"
       ]
     }
   ]
