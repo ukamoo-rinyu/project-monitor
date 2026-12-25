@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 11:12",
+  "updatedAt": "2026-12-25 11:08",
   "count": 300,
   "articles": [
     {
@@ -51,6 +51,20 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yWER4TlJNSHEzdHJYLUVvVEtjYzhVdmlVa1FWYVVDQmMyWGZfaEZ0em5NeW56MXZDVzR5RjliNTUwQll5eVItYk1ybnJyZzNqR0RwMW9Ub0dmVUo3MXk5VE5uTE8xdzdNNTNvZzhR?oc=5",
       "source": "news",
       "sourceName": "au Webポータル",
+      "date": "2026-12-24",
+      "keywords": [
+        "施設",
+        "複合",
+        "建設"
+      ]
+    },
+    {
+      "id": "03f00b46d8e2",
+      "title": "東京・墨田区／東駒形保育園等複合施設新築３件／岡建工事ＪＶらに",
+      "summary": "東京・墨田区／東駒形保育園等複合施設新築３件／岡建工事ＪＶらに&nbsp;&nbsp;日刊建設工業新聞",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9hbGE1N0RRLWF0R001VWlyZ0lSa3B2a1FfOXZiV0JiQkpkZHppbVktakNMdnVUREpyUGN3TEZ1bU8yQjJ6eS0w?oc=5",
+      "source": "news",
+      "sourceName": "日刊建設工業新聞",
       "date": "2026-12-24",
       "keywords": [
         "施設",
@@ -194,6 +208,48 @@
       ]
     },
     {
+      "id": "a5c70cb82429",
+      "title": "人口減で公共施設の集約、自治体4割が実施 床面積増のケースも (毎日新聞)",
+      "summary": "人口減で公共施設の集約、自治体4割が実施 床面積増のケースも (毎日新聞)&nbsp;&nbsp;NewsPicks",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wSXZUYVdXbXA1QmZNY1hnb0tEQWxTSlpfYXVxVElDOV9VdXRaaWhnZnF3Vmk0NWtBYTV5b2dvUGJVUDBKWnJCSHN0OXlCM0d5NmRzR3psaG00Q0xWNEtGelpCWVdHdlE?oc=5",
+      "source": "news",
+      "sourceName": "NewsPicks",
+      "date": "2026-12-23",
+      "keywords": [
+        "施設",
+        "集約"
+      ]
+    },
+    {
+      "id": "cbea235f8b01",
+      "title": "留萌市が新交流複合施設の説明会 整備費最大81億円 コスト明示や建設地再考求める声も",
+      "summary": "留萌市が新交流複合施設の説明会 整備費最大81億円 コスト明示や建設地再考求める声も&nbsp;&nbsp;北海道新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuNEN1b0VvNEFDR0lRMnFoTFE1U1AwbzVwTUk4dC1zc2NlRXNkQU9wM00wcDVKM2hxamVMY05mcHcyUzcxNXF6ZUY3dGxBQTlFZ25vc0NkSFR6QQ?oc=5",
+      "source": "news",
+      "sourceName": "北海道新聞デジタル",
+      "date": "2026-12-23",
+      "keywords": [
+        "施設",
+        "複合",
+        "整備",
+        "コスト",
+        "建設"
+      ]
+    },
+    {
+      "id": "24c25b32805c",
+      "title": "人口減で公共施設の集約、自治体4割が実施　床面積増のケースも",
+      "summary": "人口減で公共施設の集約、自治体4割が実施 床面積増のケースも&nbsp;&nbsp;ｄメニューニュース",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSk56WVlURFppdWRPc3F0U2MwTTU1RU8wWWtlMDJMQ3BoNGJ1WEVIdzZRZFZyVk1PdE1YVUZBN3A0aUE0R25ybDd2bHlWOTZCY1NBM29qMFFmV1FnVS1yTzNvOTBqVURwV1dQd2kzRHhaM1RLUGplZWR5U3Y2Y25DWk5rQVV2Zzk4eFAtaHZlaHk2MjjSAZgBQVVfeXFMTjBFckNuXzFDUmtILUhWMlZ0ejhXQ191bnBtY1hKYW1ZX2NoV05aTG9OcUtvRVNUQkpHUGdLR1Y3RmliVm50NmNLazhObndmSWQ2UGp1UGY5MXUzRlB3ZHphdWV6dC1TVnNFY0FWM2pOTUZYd203QS03T2JwbV9UcDc0MFhwYnJSUUNFRHhPazJsTno3V0NrVUk?oc=5",
+      "source": "news",
+      "sourceName": "ｄメニューニュース",
+      "date": "2026-12-23",
+      "keywords": [
+        "施設",
+        "集約"
+      ]
+    },
+    {
       "id": "8c5fe4d3fd23",
       "title": "松菱跡地の複合施設整備へ 一般建築への移行で事業化",
       "summary": "松菱跡地の複合施設整備へ 一般建築への移行で事業化&nbsp;&nbsp;建通新聞",
@@ -218,6 +274,21 @@
       "keywords": [
         "施設",
         "再編"
+      ]
+    },
+    {
+      "id": "9c5965b4b3fc",
+      "title": "コストコ隣の複合商業施設建設が中止 市議会で中止の原因を明らかにする緊急動議も否決 山梨・南アルプス市",
+      "summary": "コストコ隣の複合商業施設建設が中止 市議会で中止の原因を明らかにする緊急動議も否決 山梨・南アルプス市&nbsp;&nbsp;Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nN0lfMmt3dFlZRjQ5Nmk3a1Uwa251RTF0WWhiTVc1VGt4OW11Q3JpNHZ5R2hBX3hfcEJGM2liLXU0NUtfZTlLWVdzRHZhS2psc05lTzdfTy1USkxNZzNVLWl1alpXaTRfRTdXd0IyMVlDTE9sbmVIcTIteUsyd3c?oc=5",
+      "source": "news",
+      "sourceName": "Yahoo!ニュース",
+      "date": "2026-12-22",
+      "keywords": [
+        "施設",
+        "複合",
+        "コスト",
+        "建設"
       ]
     },
     {
@@ -1183,6 +1254,19 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IRTdnNnRsajhOTDl4X2RBdGV1Z1BudDZEdGU4cjZHRTlxUzRqUTBrS2NtQTZFbG16MEVrYnFieDRIQ0pFOWxFOTZuTlc2dHR4eGd3Wm95WUhwZDVYMVN2NEt1SG4yNnRwT0dNRG0zSGlvaUo3aFRRVWFVRlRhelU?oc=5",
       "source": "news",
       "sourceName": "新潟市",
+      "date": "2026-12-10",
+      "keywords": [
+        "施設",
+        "再編"
+      ]
+    },
+    {
+      "id": "9d12c328aa29",
+      "title": "最優秀賞に倉敷市 公共施設再編評価 日本ファシリティマネジメント大賞",
+      "summary": "最優秀賞に倉敷市 公共施設再編評価 日本ファシリティマネジメント大賞&nbsp;&nbsp;山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMdjRsOE5pM3VvbHc1MGJnbFVNYmFQckE0bkxnc3RNNHNWN1pNcTRDN3ctcVRuNkxfNVRsdGNGb2RGaVpIVGUyVllkVm96UlhoMks4TGo1TnJ3N3lET2gtcDlpVXlBTXVFSDhqaUtkX3pMRVpNMU1ZU213?oc=5",
+      "source": "news",
+      "sourceName": "山陽新聞",
       "date": "2026-12-10",
       "keywords": [
         "施設",
@@ -3795,6 +3879,18 @@
       ]
     },
     {
+      "id": "1e6c582c6800",
+      "title": "岡山市新庁舎が建築プロジェクト表彰 ＣＯＰの一環、環境配慮を評価",
+      "summary": "岡山市新庁舎が建築プロジェクト表彰 ＣＯＰの一環、環境配慮を評価&nbsp;&nbsp;山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YSmdOZ1h0anlaSWJzYnFVcTJPSk42aXVUenlTYzg0bDhZMkVxZE1ndWNaVDRaVk1SMl9lc1VWbFhkR01QWjRWU20xcHVidTVaT2lfbnhCemVKNVFmS1E?oc=5",
+      "source": "news",
+      "sourceName": "山陽新聞",
+      "date": "2026-11-18",
+      "keywords": [
+        "建築プロジェクト"
+      ]
+    },
+    {
       "id": "62683f3e0bbb",
       "title": "三和不／東京都新宿区に大型複合施設／世界最高水準の音楽ホールなど整備",
       "summary": "三和不／東京都新宿区に大型複合施設／世界最高水準の音楽ホールなど整備&nbsp;&nbsp;日刊建設工業新聞",
@@ -3843,95 +3939,6 @@
       "date": "2026-11-17",
       "keywords": [
         "整備"
-      ]
-    },
-    {
-      "id": "f785956004af",
-      "title": "トレファク法人在庫買取サービス、全国約3,000棟の建設現場から「窓用エアコン」の買取を開始",
-      "summary": "トレファク法人在庫買取サービス、全国約3,000棟の建設現場から「窓用エアコン」の買取を開始&nbsp;&nbsp;Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FNDRuRjM2dnd3em5LWmpjdVJWcmtKLWJ4RGhydDNhVVRSQ2U1MzVFaUtGQmlMS3VlcVg2THZmRDZMajd3SDUwdDJPOUJwM2s4SmV5clQ3QzUybHhQbEJVNWNxX0Z1MFZnMUtjdmpxbU0tZw?oc=5",
-      "source": "news",
-      "sourceName": "Infoseek",
-      "date": "2026-11-17",
-      "keywords": [
-        "建設"
-      ]
-    },
-    {
-      "id": "10cfb1894651",
-      "title": "トゥアンジャオの住民は満場一致で賛成し、480億ベトナムドン規模のスポーツ複合施設の建設に資金を提供した。",
-      "summary": "トゥアンジャオの住民は満場一致で賛成し、480億ベトナムドン規模のスポーツ複合施設の建設に資金を提供した。&nbsp;&nbsp;Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR2wwZF9YU3c0eWkxbmJITm56Qnl1OWYtTkNYOXRxYUpNU1Vkb0xPWjk5MXdIaC1rTTh5ekt1akM5cExYTkc4TE9OSUJKS2xrVHJjZDZON0xuMXoxWEVYeDdqNVlKNXIyRXRScjRrbXd2UUtLbjFEeG1XdjRpeDFiSlU3cC1BdWZ1UDJLNTNXSXAya2txT0djUUJUVjN2UQ?oc=5",
-      "source": "news",
-      "sourceName": "Vietnam.vn",
-      "date": "2026-11-17",
-      "keywords": [
-        "施設",
-        "複合",
-        "建設"
-      ]
-    },
-    {
-      "id": "e7d74561a48d",
-      "title": "新スタジアム整備 基本計画策定に向けた作業を開始 早ければ来年1月にも最初の案が公表見通し 秋田市（ABS秋田放送）",
-      "summary": "新スタジアム整備 基本計画策定に向けた作業を開始 早ければ来年1月にも最初の案が公表見通し 秋田市（ABS秋田放送）&nbsp;&nbsp;Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aS09ycExmVDBWNzY0b25YUEJ1VzRoSTdKazVXUlphUGZzRjY0dklCT0psbS1Fdm83WHNtN2xNMXJLekxReFpvSE9ueFN6RGdGRXJXY3ZnejRoZTZydWdIRkY0R3FUV1JPbGxCem56aTlZR1ZqcmtIN2N0aTZNd3c?oc=5",
-      "source": "news",
-      "sourceName": "Yahoo!ニュース",
-      "date": "2026-11-17",
-      "keywords": [
-        "整備"
-      ]
-    },
-    {
-      "id": "0ebf8a53d215",
-      "title": "Housing NOWの建築プロジェクト ミャンマーの紛争地域に建設された竹の診療所",
-      "summary": "Housing NOWの建築プロジェクト ミャンマーの紛争地域に建設された竹の診療所&nbsp;&nbsp;ADF Web Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaHRTZS1FMzM4azlNamthNzNpOU94M0d2MGxwU1Zkb0swcHpoOXRBRWcxa1EwSXd4ZjZZVmpWNWQ5alU1eW5idDB3cHNaZmk5SXNfS3MxQ1A5b0RIYzR6LTlOWGRSbWhCUVhtU3FLbEdUTWF4Wk1nOTVGTXp1cE4telFnd0VCOEJK?oc=5",
-      "source": "news",
-      "sourceName": "ADF Web Magazine",
-      "date": "2026-11-17",
-      "keywords": [
-        "建築プロジェクト",
-        "建設"
-      ]
-    },
-    {
-      "id": "b12ddf640737",
-      "title": "【終了】災害リスクを踏まえた恵那市公共施設整備ガイドライン（案）への意見を募集|ようこそ恵那市へ｜恵那市公式ウェブサイト",
-      "summary": "【終了】災害リスクを踏まえた恵那市公共施設整備ガイドライン（案）への意見を募集|ようこそ恵那市へ｜恵那市公式ウェブサイト&nbsp;&nbsp;恵那市",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX3JLMnBZcUpMUHBka015WlZsTU5JNU9RdWx2OTFuYzA1NUE3NDNTNzBkR21ndVZIeEIxYXdRVmxUTTluOW5nMzhRTEIxWUJzUzNVYUpGWXhCb0pYVWN5RFNLUXFFYkJ2dy1jQ2NxX2VqeTBRSU94cEZqcU1hZ1VhRXRrRnNDaHR6UVhUTA?oc=5",
-      "source": "news",
-      "sourceName": "恵那市",
-      "date": "2026-11-17",
-      "keywords": [
-        "施設",
-        "整備"
-      ]
-    },
-    {
-      "id": "8f262cf24e91",
-      "title": "大田区政ブログ 第2回・公共施設の老朽化問題",
-      "summary": "大田区政ブログ 第2回・公共施設の老朽化問題&nbsp;&nbsp;選挙ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oRXZzY0tOSFZFQXFaUzNWazduWDl0VUxKTTVmaVotdmdNOTR4cnlPMzNxQ0R2TzJuSTlpeDViQUhTU1dZZVhOOXdlOXBmRE5NbGU5Nll4ZEtwcjhZQ3o0?oc=5",
-      "source": "news",
-      "sourceName": "選挙ドットコム",
-      "date": "2026-11-16",
-      "keywords": [
-        "施設"
-      ]
-    },
-    {
-      "id": "3bd53bbfee23",
-      "title": "東北各県・仙台市／当初予算編成方針／福島など建設コスト上昇分を反映",
-      "summary": "東北各県・仙台市／当初予算編成方針／福島など建設コスト上昇分を反映&nbsp;&nbsp;日刊建設工業新聞",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1JZWcwVmRORVpBR2IyMzJmMFpsOS1kWFRzcWdLdjRGbUlyRThQVHJOdzdPU1FsV2JlMjhqWkc5ak5kdVU1Qm04?oc=5",
-      "source": "news",
-      "sourceName": "日刊建設工業新聞",
-      "date": "2026-11-16",
-      "keywords": [
-        "コスト",
-        "建設"
       ]
     }
   ]
